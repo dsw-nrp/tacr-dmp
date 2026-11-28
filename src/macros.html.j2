@@ -39,7 +39,7 @@
 
 {%- macro formatDetection() -%}
   {# HTML with warnings #}
-  {%- if dc.document.format_uuid == "990bad19-516f-4241-b5f2-06aa560a244c" -%}
+  {%- if dc.document.format.uuid == "990bad19-516f-4241-b5f2-06aa560a244c" -%}
     HTML_with_warnings
   {%- endif -%}
 {%- endmacro -%}

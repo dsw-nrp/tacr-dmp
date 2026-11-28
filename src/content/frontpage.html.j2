@@ -18,7 +18,7 @@
 
 
     <div class="version-info">
-      {% for version in dc.project.versions if version.uuid == dc.project.version %}
+      {% for version in dc.questionnaire.versions if version.uuid == dc.questionnaire.version %}
         <div class="version">{{version.name}}</div>
       {% endfor %}
       <div class="date">{{ data.meta.document.createdAt|datetime_format("%d %B %Y") }}</div>
