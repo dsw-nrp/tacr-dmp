@@ -1,17 +1,14 @@
 {
-    "templateId": "tacr-dmp",
-    "organizationId": "dmp.eosc.cz",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "name": "TAČR DMP",
     "description": "TAČR Data Management Plan for Czech National Repository Platform",
     "license": "Apache-2.0",
-    "metamodelVersion": "18.0",
+    "metamodelVersion": "19.0",
     "allowedPackages": [
         {
-            "orgId": "dmp.eosc.cz",
-            "kmId": "czech-nrp-km",
             "minVersion": "1.0.1",
-            "maxVersion": null
+            "maxVersion": null,
+            "id": "dmp.eosc.cz.czech-nrp-km"
         }
     ],
     "formats": [
@@ -98,5 +95,7 @@
             "LICENSE",
             "static/*"
         ]
-    }
+    },
+    "id": "dmp.eosc.cz.tacr-dmp",
+    "language": "en"
 }
